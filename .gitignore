@@ -1,0 +1,12 @@
+# 运行期产生的敏感文件，永远不要提交
+config.ini
+*.session
+*.session-journal
+.login_state.json
+state.json
+logs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
